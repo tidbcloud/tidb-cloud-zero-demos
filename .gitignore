@@ -1,0 +1,11 @@
+.DS_Store
+._*
+
+# macOS / Finder metadata
+.Spotlight-V100
+.Trashes
+
+# Editor swap / temp files
+*.swp
+*.swo
+*~
