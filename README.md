@@ -1,5 +1,5 @@
 # TiDB Cloud Zero Demos
-
+<!--cla-->
 This repository collects product demos built around **TiDB Cloud Zero**.
 
 TiDB Cloud Zero is a zero-signup, zero-config, zero-friction way to get instant access to a real **TiDB Cloud** SQL database environment. It is **MySQL-compatible**, **TLS-secured**, and built for rapid prototyping, demos, automation, and AI agent workflows.
