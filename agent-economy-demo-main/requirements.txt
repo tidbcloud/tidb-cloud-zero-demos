@@ -1,5 +1,6 @@
 pymysql>=1.1.0
-requests>=2.31.0
+requests>=2.32.4
+urllib3>=2.5.0
 
 # For real x402 payments (live mode): pip install "x402[requests,evm]"
 # Includes eth-account, EIP-712 signing, and automatic 402 payment handling
